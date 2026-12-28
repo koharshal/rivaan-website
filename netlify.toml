@@ -1,14 +1,5 @@
 [[redirects]]
-  from = "https://www.rivaan.co/*"
-  to = "https://rivaan.co/:splat"
+  from = "/*"
+  to = "https://qumek.com/"
   status = 301
   force = true
-
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Content-Security-Policy = "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self'; frame-ancestors 'self'"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
-    X-Frame-Options = "SAMEORIGIN"
